@@ -83,7 +83,8 @@ h3 {
 
 .profile {
     width: 200px;
-    float: left;
+    padding-left: 640px;
+    padding-top: 80px;
 }
 
 .c_gallery {
