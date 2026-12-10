@@ -72,6 +72,13 @@ nav a:hover {
     width: 70%;
 }
 
+.project_titles {
+    font-family: "Pixelify Sans", sans-serif;
+    color: #73fff3;
+    text-decoration: none;
+    text-align: center;
+}
+
 .project_one, .project_two, .project_three {
     padding: 40px;
 }
